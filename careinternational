@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy at Home Care International</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f2f7f6;
+      color: #333;
+    }
+    header {
+      background-color: #dceef2;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      color: #20515c;
+    }
+    nav {
+      background-color: #aad1d3;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding: 10px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #003c3c;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .hero {
+      background-color: #eaf4f4;
+      text-align: center;
+      padding: 40px 20px;
+      border-bottom: 2px solid #cce2e4;
+    }
+    .gallery img {
+      max-width: 100%;
+      height: auto;
+      margin: 10px;
+      border-radius: 8px;
+    }
+    footer {
+      background-color: #c8dedc;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    input, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+    }
+    .lang-toggle {
+      position: fixed;
+      top: 10px;
+      right: 10px;
+    }
+    .btn-lang {
+      background: #005a5a;
+      color: white;
+      border: none;
+      padding: 8px;
+      margin-left: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="lang-toggle">
+    <button class="btn-lang" onclick="setLang('es')">ES</button>
+    <button class="btn-lang" onclick="setLang('en')">EN</button>
+  </div>
+
+  <header>
+    <h1 data-es="Happy at Home Care International" data-en="Happy at Home Care International">Happy at Home Care International</h1>
+    <p data-es="La tranquilidad de estar bien acompañado" data-en="The peace of being well accompanied">La tranquilidad de estar bien acompañado</p>
+  </header>
+
+  <nav>
+    <a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a>
+    <a href="#nosotros" data-es="Sobre Nosotros" data-en="About Us">Sobre Nosotros</a>
+    <a href="#servicios" data-es="Servicios" data-en="Services">Servicios</a>
+    <a href="#galeria" data-es="Galería" data-en="Gallery">Galería</a>
+    <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+  </nav>
+
+  <section id="inicio" class="hero">
+    <h2 data-es="Cuidamos de tus seres queridos en casa" data-en="We care for your loved ones at home">Cuidamos de tus seres queridos en casa</h2>
+    <p data-es="Especializados en asistencia a personas mayores de habla inglesa en la Comunidad Valenciana."
+       data-en="Specialists in home care for English-speaking seniors in the Valencian Community.">
+      Especializados en asistencia a personas mayores de habla inglesa en la Comunidad Valenciana.
+    </p>
+  </section>
+
+  <section id="nosotros">
+    <h2 data-es="Sobre Nosotros" data-en="About Us">Sobre Nosotros</h2>
+    <p data-es="Somos una empresa con experiencia en Reino Unido y España, dedicada a la asistencia domiciliaria de personas mayores. Nuestro equipo multilingüe ofrece un trato profesional, cálido y humano."
+       data-en="We are a company with experience in the UK and Spain, dedicated to home care for elderly people. Our multilingual team offers professional, warm, and human care.">
+      Somos una empresa con experiencia en Reino Unido y España, dedicada a la asistencia domiciliaria de personas mayores...
+    </p>
+  </section>
+
+  <section id="servicios">
+    <h2 data-es="Servicios" data-en="Services">Servicios</h2>
+    <ul>
+      <li data-es="Asistencia a domicilio personalizada" data-en="Personalized home care">Asistencia a domicilio personalizada</li>
+      <li data-es="Cuidados básicos de salud y enfermería" data-en="Basic health and nursing care">Cuidados básicos de salud y enfermería</li>
+      <li data-es="Acompañamiento y paseos" data-en="Companionship and walks">Acompañamiento y paseos</li>
+      <li data-es="Ayuda a la movilidad y tareas del hogar" data-en="Mobility support and housekeeping">Ayuda a la movilidad y tareas del hogar</li>
+      <li data-es="Cuidadoras internas (live-in)" data-en="Live-in caregivers">Cuidadoras internas (live-in)</li>
+    </ul>
+  </section>
+
+  <section id="galeria" class="gallery">
+    <h2 data-es="Galería" data-en="Gallery">Galería</h2>
+    <img src="https://via.placeholder.com/600x400?text=Imagen+1" alt="Imagen 1">
+    <img src="https://via.placeholder.com/600x400?text=Imagen+2" alt="Imagen 2">
+    <img src="https://via.placeholder.com/600x400?text=Imagen+3" alt="Imagen 3">
+  </section>
+
+  <section id="contacto">
+    <h2 data-es="Contacto" data-en="Contact">Contacto</h2>
+    <form action="mailto:happy.at.home.international@gmail.com" method="post" enctype="text/plain">
+      <div class="form-group">
+        <label data-es="Nombre" data-en="Name">Nombre</label>
+        <input type="text" name="name" required>
+      </div>
+      <div class="form-group">
+        <label data-es="Correo electrónico" data-en="Email">Correo electrónico</label>
+        <input type="email" name="email" required>
+      </div>
+      <div class="form-group">
+        <label data-es="Mensaje" data-en="Message">Mensaje</label>
+        <textarea name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit" data-es="Enviar" data-en="Send">Enviar</button>
+    </form>
+    <p>
+      <strong>Email:</strong> happy.at.home.international@gmail.com<br>
+      <strong>Teléfono:</strong> 613 528 716<br>
+      <strong>Dirección:</strong> Centro de Negocios Bulevar Parque oficina 4-8, Torrellano, Alicante
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Happy at Home Care International</p>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('[data-es]').forEach(el => {
+        el.innerText = lang === 'es' ? el.dataset.es : el.dataset.en;
+      });
+    }
+  </script>
+</body>
+</html>
